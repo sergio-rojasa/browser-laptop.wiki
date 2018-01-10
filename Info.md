@@ -1,3 +1,23 @@
+Input
+Search Term - Search term for the search engine.
+Search Engine URL - Menu URL link.
+Search Engine Favicon - Menu Label.
+Output:
+A menu component
+
+
+A Submenu
+
+with the generic components that accept a 
+
+1.Search Engine Favicon
+
+2.Search-Engine URL
+
+Output:
+
+A component that searches for a search term.
+
 js/data/searchProviders.js
 
 app/extensions/brave/locales/en-us/menu.properties
