@@ -3,7 +3,9 @@ app/extensions/brave/locales/en-us/menu.properties
 openSearch=Search for "{{selectedVariable}}" is used on a right click context menu for searching a selected term.
 
 js/contextMenus.js
+
 is a component to display a menu item
+
 const searchSelectionMenuItem = (location) => {
   var searchText = textUtils.ellipse(location)
   return {
