@@ -11,3 +11,5 @@
 6.Would going for a given solution negatively affect any other ongoing request from the client? (e.g. Is it working against other things they requested)
 
 7.Is the client aware of how the proposed changes would look like in real life? Are they aware of any drawbacks of the solution?
+
+https://simpleprogrammer.com/2011/01/08/solving-problems-breaking-it-down/
