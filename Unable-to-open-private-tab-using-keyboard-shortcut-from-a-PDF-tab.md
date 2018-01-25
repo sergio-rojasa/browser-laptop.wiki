@@ -1,4 +1,6 @@
-What is the problem the requestor facing? When the user is viewing a pdf document and then press ctrl + p
+What is the problem the requestor facing? 
+
+While a user is viewing a pdf document if they press Ctrl + p then a print dialogue appears, instead of opening a new private tab.
 
 What is the requestor trying to achieve?
 
