@@ -4,6 +4,8 @@ While a user is viewing a pdf document if they press Ctrl + p then a print dialo
 
 What is the requestor trying to achieve?
 
+While the user is viewing a pdf document when they press Ctrl + p, the browser should open a new private tab.
+
 How to reproduce the problem?
   1. Run: npm run watch
   2. Run: npm run start
