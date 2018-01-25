@@ -10,4 +10,5 @@ How to reproduce the problem?
   5. Results: 
   
      The true result is it opens a print dialogue.
+
      The expected result is the browser should open a new private tab
