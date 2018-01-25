@@ -1,4 +1,4 @@
-What is the problem the requestor facing?
+What is the problem the requestor facing? When the user is viewing a pdf document and then press ctrl + p
 
 What is the requestor trying to achieve?
 
