@@ -11,3 +11,7 @@ How to reproduce the problem?
   2. Run: npm run start
   3. In the browser url type: https://blogs.adobe.com/security/SampleSignedPDFDocument.pdf
   4. press ctrl + p
+
+Pseudo code:
+  1. When the user press Ctrl + p
+  2. browser should open a new private tab.
