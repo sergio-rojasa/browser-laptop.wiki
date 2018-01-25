@@ -1,6 +1,6 @@
 What is the problem the requestor facing? 
 
-While a user is viewing a pdf document if they press Ctrl + p then a print dialogue appears, instead of opening a new private tab.
+While the user is viewing a pdf document when they press Ctrl + p, the browser open a  print dialogue.
 
 What is the requestor trying to achieve?
 
